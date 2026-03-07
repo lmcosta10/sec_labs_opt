@@ -1,0 +1,3 @@
+- conditional_response.py: the site responds differently whether the injected statement is true or not, so you query the db and checks if the response is equal to something, in order to extract info.
+    - Assumes you know the difference in site responses, the db structure, and that it is not an Oracle db (if it is, adjust the query).
+    - Used in a PortSwigger web lab
